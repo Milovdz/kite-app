@@ -1,293 +1,41 @@
 {
   "spot": "Kijkduin",
-  "generatedAt": "2026-12-10T07:45:26+00:00",
+  "generatedAt": "2026-12-11T00:50:52+00:00",
   "current": {
-    "windKn": 9.7,
-    "gustKn": 14.2,
-    "dirDeg": 208
+    "windKn": 4.4,
+    "gustKn": 6.0,
+    "dirDeg": 304
   },
   "actuals": [
     {
       "time": "01:00",
-      "windKn": 8.3,
-      "gustKn": 12.1,
-      "dirDeg": 265
+      "windKn": 5.4,
+      "gustKn": 7.7,
+      "dirDeg": 306
     },
     {
       "time": "01:10",
-      "windKn": 8.5,
-      "gustKn": 12.4,
-      "dirDeg": 262
+      "windKn": 4.1,
+      "gustKn": 5.5,
+      "dirDeg": 292
     },
     {
       "time": "01:20",
-      "windKn": 7.2,
-      "gustKn": 10.0,
-      "dirDeg": 262
+      "windKn": 5.1,
+      "gustKn": 7.6,
+      "dirDeg": 295
     },
     {
       "time": "01:30",
-      "windKn": 7.4,
-      "gustKn": 11.6,
-      "dirDeg": 261
+      "windKn": 4.8,
+      "gustKn": 7.8,
+      "dirDeg": 302
     },
     {
       "time": "01:40",
-      "windKn": 8.1,
-      "gustKn": 11.1,
-      "dirDeg": 259
-    },
-    {
-      "time": "01:50",
-      "windKn": 8.3,
-      "gustKn": 12.7,
-      "dirDeg": 258
-    },
-    {
-      "time": "02:00",
-      "windKn": 8.4,
-      "gustKn": 13.3,
-      "dirDeg": 258
-    },
-    {
-      "time": "02:10",
-      "windKn": 8.7,
-      "gustKn": 11.9,
-      "dirDeg": 261
-    },
-    {
-      "time": "02:20",
-      "windKn": 8.2,
-      "gustKn": 12.1,
-      "dirDeg": 257
-    },
-    {
-      "time": "02:30",
-      "windKn": 9.6,
-      "gustKn": 15.0,
-      "dirDeg": 257
-    },
-    {
-      "time": "02:40",
-      "windKn": 8.8,
-      "gustKn": 12.3,
-      "dirDeg": 254
-    },
-    {
-      "time": "02:50",
-      "windKn": 8.4,
-      "gustKn": 13.6,
-      "dirDeg": 252
-    },
-    {
-      "time": "03:00",
-      "windKn": 8.8,
-      "gustKn": 13.6,
-      "dirDeg": 255
-    },
-    {
-      "time": "03:10",
-      "windKn": 8.8,
-      "gustKn": 13.0,
-      "dirDeg": 261
-    },
-    {
-      "time": "03:20",
-      "windKn": 7.1,
-      "gustKn": 9.2,
-      "dirDeg": 250
-    },
-    {
-      "time": "03:30",
-      "windKn": 7.7,
-      "gustKn": 10.5,
-      "dirDeg": 241
-    },
-    {
-      "time": "03:40",
-      "windKn": 7.2,
-      "gustKn": 11.4,
-      "dirDeg": 238
-    },
-    {
-      "time": "03:50",
-      "windKn": 8.0,
-      "gustKn": 11.7,
-      "dirDeg": 238
-    },
-    {
-      "time": "04:00",
-      "windKn": 7.6,
-      "gustKn": 10.8,
-      "dirDeg": 239
-    },
-    {
-      "time": "04:10",
-      "windKn": 7.6,
-      "gustKn": 11.3,
-      "dirDeg": 238
-    },
-    {
-      "time": "04:20",
-      "windKn": 8.2,
-      "gustKn": 11.3,
-      "dirDeg": 244
-    },
-    {
-      "time": "04:30",
-      "windKn": 8.7,
-      "gustKn": 13.0,
-      "dirDeg": 242
-    },
-    {
-      "time": "04:40",
-      "windKn": 9.0,
-      "gustKn": 12.0,
-      "dirDeg": 241
-    },
-    {
-      "time": "04:50",
-      "windKn": 8.8,
-      "gustKn": 11.8,
-      "dirDeg": 238
-    },
-    {
-      "time": "05:00",
-      "windKn": 8.2,
-      "gustKn": 12.0,
-      "dirDeg": 242
-    },
-    {
-      "time": "05:10",
-      "windKn": 8.9,
-      "gustKn": 12.4,
-      "dirDeg": 243
-    },
-    {
-      "time": "05:20",
-      "windKn": 7.4,
-      "gustKn": 10.3,
-      "dirDeg": 241
-    },
-    {
-      "time": "05:30",
-      "windKn": 8.2,
-      "gustKn": 11.1,
-      "dirDeg": 233
-    },
-    {
-      "time": "05:40",
-      "windKn": 9.6,
-      "gustKn": 15.1,
-      "dirDeg": 240
-    },
-    {
-      "time": "05:50",
-      "windKn": 7.1,
-      "gustKn": 11.7,
-      "dirDeg": 234
-    },
-    {
-      "time": "06:00",
-      "windKn": 6.7,
-      "gustKn": 9.0,
-      "dirDeg": 224
-    },
-    {
-      "time": "06:10",
-      "windKn": 7.1,
-      "gustKn": 10.8,
-      "dirDeg": 218
-    },
-    {
-      "time": "06:20",
-      "windKn": 7.1,
-      "gustKn": 11.0,
-      "dirDeg": 223
-    },
-    {
-      "time": "06:30",
-      "windKn": 7.7,
-      "gustKn": 10.7,
-      "dirDeg": 218
-    },
-    {
-      "time": "06:40",
-      "windKn": 8.3,
-      "gustKn": 12.5,
-      "dirDeg": 216
-    },
-    {
-      "time": "06:50",
-      "windKn": 9.1,
-      "gustKn": 14.8,
-      "dirDeg": 216
-    },
-    {
-      "time": "07:00",
-      "windKn": 7.5,
-      "gustKn": 11.4,
-      "dirDeg": 221
-    },
-    {
-      "time": "07:10",
-      "windKn": 8.6,
-      "gustKn": 12.4,
-      "dirDeg": 224
-    },
-    {
-      "time": "07:20",
-      "windKn": 10.4,
-      "gustKn": 14.8,
-      "dirDeg": 222
-    },
-    {
-      "time": "07:30",
-      "windKn": 9.8,
-      "gustKn": 13.3,
-      "dirDeg": 224
-    },
-    {
-      "time": "07:40",
-      "windKn": 8.7,
-      "gustKn": 12.5,
-      "dirDeg": 225
-    },
-    {
-      "time": "07:50",
-      "windKn": 8.7,
-      "gustKn": 11.7,
-      "dirDeg": 219
-    },
-    {
-      "time": "08:00",
-      "windKn": 9.0,
-      "gustKn": 12.3,
-      "dirDeg": 214
-    },
-    {
-      "time": "08:10",
-      "windKn": 8.8,
-      "gustKn": 12.6,
-      "dirDeg": 209
-    },
-    {
-      "time": "08:20",
-      "windKn": 9.7,
-      "gustKn": 13.9,
-      "dirDeg": 207
-    },
-    {
-      "time": "08:30",
-      "windKn": 9.3,
-      "gustKn": 15.7,
-      "dirDeg": 209
-    },
-    {
-      "time": "08:40",
-      "windKn": 9.7,
-      "gustKn": 14.2,
-      "dirDeg": 208
+      "windKn": 4.4,
+      "gustKn": 6.0,
+      "dirDeg": 304
     }
   ]
 }

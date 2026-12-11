@@ -1,293 +1,41 @@
 {
   "spot": "IJmuiden",
-  "generatedAt": "2026-12-10T07:45:24+00:00",
+  "generatedAt": "2026-12-11T00:50:50+00:00",
   "current": {
-    "windKn": 20.6,
-    "gustKn": 25.4,
-    "dirDeg": 232
+    "windKn": 21.5,
+    "gustKn": 26.3,
+    "dirDeg": 334
   },
   "actuals": [
     {
       "time": "01:00",
-      "windKn": 9.1,
-      "gustKn": 10.9,
-      "dirDeg": 258
+      "windKn": 20.5,
+      "gustKn": 27.3,
+      "dirDeg": 341
     },
     {
       "time": "01:10",
-      "windKn": 8.8,
-      "gustKn": 10.5,
-      "dirDeg": 260
+      "windKn": 23.0,
+      "gustKn": 30.7,
+      "dirDeg": 355
     },
     {
       "time": "01:20",
-      "windKn": 9.7,
-      "gustKn": 11.5,
-      "dirDeg": 260
+      "windKn": 18.7,
+      "gustKn": 24.6,
+      "dirDeg": 349
     },
     {
       "time": "01:30",
-      "windKn": 10.6,
-      "gustKn": 12.8,
-      "dirDeg": 259
+      "windKn": 19.0,
+      "gustKn": 25.1,
+      "dirDeg": 340
     },
     {
       "time": "01:40",
-      "windKn": 10.5,
-      "gustKn": 11.9,
-      "dirDeg": 257
-    },
-    {
-      "time": "01:50",
-      "windKn": 11.3,
-      "gustKn": 13.5,
-      "dirDeg": 259
-    },
-    {
-      "time": "02:00",
-      "windKn": 12.7,
-      "gustKn": 15.7,
-      "dirDeg": 255
-    },
-    {
-      "time": "02:10",
-      "windKn": 14.3,
-      "gustKn": 17.0,
-      "dirDeg": 254
-    },
-    {
-      "time": "02:20",
-      "windKn": 14.2,
-      "gustKn": 17.0,
-      "dirDeg": 255
-    },
-    {
-      "time": "02:30",
-      "windKn": 14.3,
-      "gustKn": 16.5,
-      "dirDeg": 257
-    },
-    {
-      "time": "02:40",
-      "windKn": 15.3,
-      "gustKn": 17.5,
-      "dirDeg": 257
-    },
-    {
-      "time": "02:50",
-      "windKn": 14.8,
-      "gustKn": 16.6,
-      "dirDeg": 256
-    },
-    {
-      "time": "03:00",
-      "windKn": 16.0,
-      "gustKn": 19.0,
-      "dirDeg": 252
-    },
-    {
-      "time": "03:10",
-      "windKn": 15.9,
-      "gustKn": 19.3,
-      "dirDeg": 250
-    },
-    {
-      "time": "03:20",
-      "windKn": 15.2,
-      "gustKn": 17.8,
-      "dirDeg": 250
-    },
-    {
-      "time": "03:30",
-      "windKn": 15.7,
-      "gustKn": 18.8,
-      "dirDeg": 254
-    },
-    {
-      "time": "03:40",
-      "windKn": 14.8,
-      "gustKn": 17.3,
-      "dirDeg": 254
-    },
-    {
-      "time": "03:50",
-      "windKn": 15.0,
-      "gustKn": 17.0,
-      "dirDeg": 252
-    },
-    {
-      "time": "04:00",
-      "windKn": 15.3,
-      "gustKn": 17.7,
-      "dirDeg": 250
-    },
-    {
-      "time": "04:10",
-      "windKn": 15.4,
-      "gustKn": 18.4,
-      "dirDeg": 252
-    },
-    {
-      "time": "04:20",
-      "windKn": 15.2,
-      "gustKn": 17.6,
-      "dirDeg": 253
-    },
-    {
-      "time": "04:30",
-      "windKn": 15.4,
-      "gustKn": 17.2,
-      "dirDeg": 250
-    },
-    {
-      "time": "04:40",
-      "windKn": 15.9,
-      "gustKn": 18.5,
-      "dirDeg": 248
-    },
-    {
-      "time": "04:50",
-      "windKn": 15.4,
-      "gustKn": 18.1,
-      "dirDeg": 248
-    },
-    {
-      "time": "05:00",
-      "windKn": 13.3,
-      "gustKn": 15.6,
-      "dirDeg": 239
-    },
-    {
-      "time": "05:10",
-      "windKn": 13.1,
-      "gustKn": 14.5,
-      "dirDeg": 233
-    },
-    {
-      "time": "05:20",
-      "windKn": 12.9,
-      "gustKn": 15.1,
-      "dirDeg": 231
-    },
-    {
-      "time": "05:30",
-      "windKn": 14.5,
-      "gustKn": 15.9,
-      "dirDeg": 233
-    },
-    {
-      "time": "05:40",
-      "windKn": 14.9,
-      "gustKn": 16.5,
-      "dirDeg": 235
-    },
-    {
-      "time": "05:50",
-      "windKn": 15.9,
-      "gustKn": 18.5,
-      "dirDeg": 237
-    },
-    {
-      "time": "06:00",
-      "windKn": 16.6,
-      "gustKn": 18.6,
-      "dirDeg": 238
-    },
-    {
-      "time": "06:10",
-      "windKn": 15.3,
-      "gustKn": 17.1,
-      "dirDeg": 236
-    },
-    {
-      "time": "06:20",
-      "windKn": 15.7,
-      "gustKn": 17.4,
-      "dirDeg": 235
-    },
-    {
-      "time": "06:30",
-      "windKn": 16.6,
-      "gustKn": 19.1,
-      "dirDeg": 238
-    },
-    {
-      "time": "06:40",
-      "windKn": 17.2,
-      "gustKn": 20.0,
-      "dirDeg": 238
-    },
-    {
-      "time": "06:50",
-      "windKn": 17.1,
-      "gustKn": 19.3,
-      "dirDeg": 236
-    },
-    {
-      "time": "07:00",
-      "windKn": 17.9,
-      "gustKn": 20.4,
-      "dirDeg": 236
-    },
-    {
-      "time": "07:10",
-      "windKn": 19.9,
-      "gustKn": 23.0,
-      "dirDeg": 240
-    },
-    {
-      "time": "07:20",
-      "windKn": 19.4,
-      "gustKn": 21.7,
-      "dirDeg": 236
-    },
-    {
-      "time": "07:30",
-      "windKn": 18.7,
-      "gustKn": 21.5,
-      "dirDeg": 235
-    },
-    {
-      "time": "07:40",
-      "windKn": 18.3,
-      "gustKn": 20.6,
-      "dirDeg": 231
-    },
-    {
-      "time": "07:50",
-      "windKn": 19.5,
-      "gustKn": 22.8,
-      "dirDeg": 234
-    },
-    {
-      "time": "08:00",
-      "windKn": 19.3,
-      "gustKn": 21.8,
-      "dirDeg": 233
-    },
-    {
-      "time": "08:10",
-      "windKn": 18.4,
-      "gustKn": 20.9,
-      "dirDeg": 232
-    },
-    {
-      "time": "08:20",
-      "windKn": 18.9,
-      "gustKn": 21.7,
-      "dirDeg": 234
-    },
-    {
-      "time": "08:30",
-      "windKn": 19.2,
-      "gustKn": 22.0,
-      "dirDeg": 231
-    },
-    {
-      "time": "08:40",
-      "windKn": 20.6,
-      "gustKn": 25.4,
-      "dirDeg": 232
+      "windKn": 21.5,
+      "gustKn": 26.3,
+      "dirDeg": 334
     }
   ]
 }
