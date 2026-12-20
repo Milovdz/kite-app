@@ -1,10 +1,10 @@
 {
   "spot": "Schellinkhout",
-  "generatedAt": "2026-12-20T20:06:14+00:00",
+  "generatedAt": "2026-12-20T23:28:15+00:00",
   "current": {
-    "windKn": 0.8,
-    "gustKn": 1.4,
-    "dirDeg": 55
+    "windKn": 2.0,
+    "gustKn": 2.9,
+    "dirDeg": 264
   },
   "actuals": [
     {
@@ -732,6 +732,126 @@
       "windKn": 0.8,
       "gustKn": 1.4,
       "dirDeg": 55
+    },
+    {
+      "time": "21:10",
+      "windKn": 0.1,
+      "gustKn": 1.0,
+      "dirDeg": 87
+    },
+    {
+      "time": "21:20",
+      "windKn": 1.1,
+      "gustKn": 1.6,
+      "dirDeg": 45
+    },
+    {
+      "time": "21:30",
+      "windKn": 1.6,
+      "gustKn": 2.0,
+      "dirDeg": 358
+    },
+    {
+      "time": "21:40",
+      "windKn": 1.2,
+      "gustKn": 1.7,
+      "dirDeg": 348
+    },
+    {
+      "time": "21:50",
+      "windKn": 1.4,
+      "gustKn": 1.6,
+      "dirDeg": 346
+    },
+    {
+      "time": "22:00",
+      "windKn": 2.4,
+      "gustKn": 3.5,
+      "dirDeg": 2
+    },
+    {
+      "time": "22:10",
+      "windKn": 3.1,
+      "gustKn": 4.6,
+      "dirDeg": 28
+    },
+    {
+      "time": "22:20",
+      "windKn": 3.1,
+      "gustKn": 3.9,
+      "dirDeg": 33
+    },
+    {
+      "time": "22:30",
+      "windKn": 3.0,
+      "gustKn": 4.2,
+      "dirDeg": 30
+    },
+    {
+      "time": "22:40",
+      "windKn": 3.0,
+      "gustKn": 3.9,
+      "dirDeg": 43
+    },
+    {
+      "time": "22:50",
+      "windKn": 2.4,
+      "gustKn": 3.3,
+      "dirDeg": 32
+    },
+    {
+      "time": "23:00",
+      "windKn": 1.4,
+      "gustKn": 2.8,
+      "dirDeg": 358
+    },
+    {
+      "time": "23:10",
+      "windKn": 1.0,
+      "gustKn": 2.3,
+      "dirDeg": 359
+    },
+    {
+      "time": "23:20",
+      "windKn": 1.8,
+      "gustKn": 2.9,
+      "dirDeg": 340
+    },
+    {
+      "time": "23:30",
+      "windKn": 1.5,
+      "gustKn": 2.1,
+      "dirDeg": 99
+    },
+    {
+      "time": "23:40",
+      "windKn": 1.0,
+      "gustKn": 1.7,
+      "dirDeg": 168
+    },
+    {
+      "time": "23:50",
+      "windKn": 1.1,
+      "gustKn": 3.1,
+      "dirDeg": 223
+    },
+    {
+      "time": "00:00",
+      "windKn": 1.5,
+      "gustKn": 2.3,
+      "dirDeg": 236
+    },
+    {
+      "time": "00:10",
+      "windKn": 1.2,
+      "gustKn": 2.2,
+      "dirDeg": 271
+    },
+    {
+      "time": "00:20",
+      "windKn": 2.0,
+      "gustKn": 2.9,
+      "dirDeg": 264
     }
   ]
 }
