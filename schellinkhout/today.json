@@ -1,10 +1,10 @@
 {
   "spot": "Schellinkhout",
-  "generatedAt": "2026-12-31T15:51:11+00:00",
+  "generatedAt": "2026-12-31T21:38:18+00:00",
   "current": {
-    "windKn": 19.4,
-    "gustKn": 28.4,
-    "dirDeg": 252
+    "windKn": 15.9,
+    "gustKn": 25.5,
+    "dirDeg": 270
   },
   "hourly": [
     {
@@ -163,75 +163,75 @@
     },
     {
       "hour": 14,
-      "forecastWindKn": 19.6,
-      "forecastGustKn": 30.1,
-      "dirDeg": 254,
+      "forecastWindKn": 19.2,
+      "forecastGustKn": 28.0,
+      "dirDeg": 252,
       "waveM": 0.74,
       "wavePeriodS": 3.0,
-      "tempC": 6.1,
+      "tempC": 6.2,
       "rainMm": 0.1,
-      "cloudPct": 91
+      "cloudPct": 100
     },
     {
       "hour": 15,
-      "forecastWindKn": 19.6,
-      "forecastGustKn": 29.9,
-      "dirDeg": 254,
+      "forecastWindKn": 19.4,
+      "forecastGustKn": 28.0,
+      "dirDeg": 260,
       "waveM": 0.74,
       "wavePeriodS": 3.0,
       "tempC": 6.4,
-      "rainMm": 0.1,
+      "rainMm": 0.2,
       "cloudPct": 100
     },
     {
       "hour": 16,
-      "forecastWindKn": 19.8,
-      "forecastGustKn": 28.6,
-      "dirDeg": 251,
+      "forecastWindKn": 19.4,
+      "forecastGustKn": 28.2,
+      "dirDeg": 244,
       "waveM": 0.66,
       "wavePeriodS": 3.0,
-      "tempC": 6.3,
-      "rainMm": 0.2,
-      "cloudPct": 45
+      "tempC": 5.8,
+      "rainMm": 0.0,
+      "cloudPct": 47
     },
     {
       "hour": 17,
-      "forecastWindKn": 24.7,
-      "forecastGustKn": 35.6,
-      "dirDeg": 239,
+      "forecastWindKn": 19.6,
+      "forecastGustKn": 27.6,
+      "dirDeg": 217,
       "waveM": 0.56,
       "wavePeriodS": 2.8,
-      "tempC": 4.7,
-      "rainMm": 2.4,
+      "tempC": 4.2,
+      "rainMm": 1.6,
       "cloudPct": 100
     },
     {
       "hour": 18,
-      "forecastWindKn": 18.1,
-      "forecastGustKn": 35.8,
-      "dirDeg": 271,
+      "forecastWindKn": 17.1,
+      "forecastGustKn": 24.3,
+      "dirDeg": 225,
       "waveM": 0.52,
       "wavePeriodS": 2.8,
-      "tempC": 5.6,
-      "rainMm": 0.2,
-      "cloudPct": 40
+      "tempC": 4.3,
+      "rainMm": 0.0,
+      "cloudPct": 100
     },
     {
       "hour": 19,
-      "forecastWindKn": 17.5,
-      "forecastGustKn": 27.2,
-      "dirDeg": 259,
+      "forecastWindKn": 15.9,
+      "forecastGustKn": 23.7,
+      "dirDeg": 249,
       "waveM": 0.48,
       "wavePeriodS": 2.7,
-      "tempC": 5.5,
+      "tempC": 5.6,
       "rainMm": 0.0,
-      "cloudPct": 1
+      "cloudPct": 100
     },
     {
       "hour": 20,
-      "forecastWindKn": 16.7,
-      "forecastGustKn": 31.9,
-      "dirDeg": 255,
+      "forecastWindKn": 14.2,
+      "forecastGustKn": 31.5,
+      "dirDeg": 248,
       "waveM": 0.42,
       "wavePeriodS": 2.5,
       "tempC": 5.6,
@@ -240,36 +240,36 @@
     },
     {
       "hour": 21,
-      "forecastWindKn": 18.7,
-      "forecastGustKn": 27.6,
-      "dirDeg": 260,
+      "forecastWindKn": 15.9,
+      "forecastGustKn": 24.7,
+      "dirDeg": 257,
       "waveM": 0.4,
       "wavePeriodS": 2.5,
-      "tempC": 5.3,
-      "rainMm": 0.3,
-      "cloudPct": 100
+      "tempC": 5.8,
+      "rainMm": 0.6,
+      "cloudPct": 19
     },
     {
       "hour": 22,
-      "forecastWindKn": 19.8,
-      "forecastGustKn": 29.5,
-      "dirDeg": 254,
+      "forecastWindKn": 15.9,
+      "forecastGustKn": 26.8,
+      "dirDeg": 282,
       "waveM": 0.38,
       "wavePeriodS": 2.5,
-      "tempC": 5.6,
-      "rainMm": 0.1,
-      "cloudPct": 87
+      "tempC": 6.1,
+      "rainMm": 0.0,
+      "cloudPct": 100
     },
     {
       "hour": 23,
-      "forecastWindKn": 18.3,
-      "forecastGustKn": 31.3,
-      "dirDeg": 262,
+      "forecastWindKn": 16.3,
+      "forecastGustKn": 24.9,
+      "dirDeg": 268,
       "waveM": 0.34,
       "wavePeriodS": 2.4,
-      "tempC": 5.9,
-      "rainMm": 0.1,
-      "cloudPct": 96
+      "tempC": 6.3,
+      "rainMm": 0.0,
+      "cloudPct": 100
     }
   ]
 }

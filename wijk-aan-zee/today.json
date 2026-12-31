@@ -1,10 +1,10 @@
 {
   "spot": "Wijk aan Zee",
-  "generatedAt": "2026-12-31T15:51:10+00:00",
+  "generatedAt": "2026-12-31T21:38:17+00:00",
   "current": {
-    "windKn": 21.2,
-    "gustKn": 36.0,
-    "dirDeg": 249
+    "windKn": 19.0,
+    "gustKn": 33.6,
+    "dirDeg": 272
   },
   "hourly": [
     {
@@ -163,113 +163,113 @@
     },
     {
       "hour": 14,
-      "forecastWindKn": 18.1,
-      "forecastGustKn": 35.0,
-      "dirDeg": 252,
+      "forecastWindKn": 19.0,
+      "forecastGustKn": 33.0,
+      "dirDeg": 249,
       "waveM": 1.84,
       "wavePeriodS": 5.7,
-      "tempC": 6.9,
+      "tempC": 6.8,
       "rainMm": 0.0,
       "cloudPct": 100
     },
     {
       "hour": 15,
-      "forecastWindKn": 19.8,
-      "forecastGustKn": 35.0,
-      "dirDeg": 258,
+      "forecastWindKn": 22.0,
+      "forecastGustKn": 36.3,
+      "dirDeg": 261,
       "waveM": 1.92,
       "wavePeriodS": 5.8,
-      "tempC": 7.1,
+      "tempC": 6.9,
       "rainMm": 0.0,
-      "cloudPct": 95
+      "cloudPct": 99
     },
     {
       "hour": 16,
-      "forecastWindKn": 21.2,
-      "forecastGustKn": 36.7,
-      "dirDeg": 246,
+      "forecastWindKn": 19.8,
+      "forecastGustKn": 35.4,
+      "dirDeg": 235,
       "waveM": 1.94,
       "wavePeriodS": 5.8,
-      "tempC": 7.1,
-      "rainMm": 0.0,
+      "tempC": 6.8,
+      "rainMm": 0.4,
       "cloudPct": 100
     },
     {
       "hour": 17,
-      "forecastWindKn": 17.9,
-      "forecastGustKn": 41.8,
-      "dirDeg": 246,
+      "forecastWindKn": 19.0,
+      "forecastGustKn": 33.2,
+      "dirDeg": 256,
       "waveM": 1.94,
       "wavePeriodS": 5.8,
-      "tempC": 5.3,
-      "rainMm": 1.6,
+      "tempC": 6.9,
+      "rainMm": 1.3,
       "cloudPct": 100
     },
     {
       "hour": 18,
       "forecastWindKn": 19.8,
-      "forecastGustKn": 36.0,
-      "dirDeg": 270,
+      "forecastGustKn": 34.2,
+      "dirDeg": 271,
       "waveM": 1.96,
       "wavePeriodS": 5.9,
-      "tempC": 6.5,
-      "rainMm": 0.2,
-      "cloudPct": 99
-    },
-    {
-      "hour": 19,
-      "forecastWindKn": 18.5,
-      "forecastGustKn": 33.8,
-      "dirDeg": 265,
-      "waveM": 1.96,
-      "wavePeriodS": 5.9,
-      "tempC": 6.4,
-      "rainMm": 0.0,
-      "cloudPct": 1
-    },
-    {
-      "hour": 20,
-      "forecastWindKn": 19.6,
-      "forecastGustKn": 34.0,
-      "dirDeg": 262,
-      "waveM": 1.96,
-      "wavePeriodS": 5.9,
-      "tempC": 6.2,
-      "rainMm": 0.0,
-      "cloudPct": 0
-    },
-    {
-      "hour": 21,
-      "forecastWindKn": 18.7,
-      "forecastGustKn": 33.6,
-      "dirDeg": 270,
-      "waveM": 1.96,
-      "wavePeriodS": 6.0,
-      "tempC": 6.2,
-      "rainMm": 0.0,
-      "cloudPct": 99
-    },
-    {
-      "hour": 22,
-      "forecastWindKn": 17.3,
-      "forecastGustKn": 32.1,
-      "dirDeg": 273,
-      "waveM": 1.98,
-      "wavePeriodS": 6.1,
-      "tempC": 6.4,
+      "tempC": 6.7,
       "rainMm": 0.0,
       "cloudPct": 100
     },
     {
+      "hour": 19,
+      "forecastWindKn": 18.1,
+      "forecastGustKn": 32.5,
+      "dirDeg": 261,
+      "waveM": 1.96,
+      "wavePeriodS": 5.9,
+      "tempC": 6.7,
+      "rainMm": 0.0,
+      "cloudPct": 8
+    },
+    {
+      "hour": 20,
+      "forecastWindKn": 18.9,
+      "forecastGustKn": 33.4,
+      "dirDeg": 258,
+      "waveM": 1.96,
+      "wavePeriodS": 5.9,
+      "tempC": 6.6,
+      "rainMm": 0.0,
+      "cloudPct": 1
+    },
+    {
+      "hour": 21,
+      "forecastWindKn": 18.3,
+      "forecastGustKn": 32.7,
+      "dirDeg": 271,
+      "waveM": 1.96,
+      "wavePeriodS": 6.0,
+      "tempC": 6.8,
+      "rainMm": 0.0,
+      "cloudPct": 87
+    },
+    {
+      "hour": 22,
+      "forecastWindKn": 19.4,
+      "forecastGustKn": 34.4,
+      "dirDeg": 272,
+      "waveM": 1.98,
+      "wavePeriodS": 6.1,
+      "tempC": 6.7,
+      "rainMm": 0.0,
+      "cloudPct": 0
+    },
+    {
       "hour": 23,
-      "forecastWindKn": 16.5,
-      "forecastGustKn": 29.7,
-      "dirDeg": 270,
+      "forecastWindKn": 16.1,
+      "forecastGustKn": 32.9,
+      "dirDeg": 274,
       "waveM": 2.0,
       "wavePeriodS": 6.1,
-      "tempC": 6.4,
+      "tempC": 6.7,
       "rainMm": 0.0,
-      "cloudPct": 66
+      "cloudPct": 98
     }
   ]
 }
